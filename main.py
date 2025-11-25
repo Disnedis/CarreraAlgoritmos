@@ -40,7 +40,7 @@ class InterfazCarrera:
         ).grid(row=0, column=0, padx=10)
         
         self.entrada_tamano = tk.Entry(frame_config, font=("Arial", 12), width=15)
-        self.entrada_tamano.insert(0, "5000")
+       
         self.entrada_tamano.grid(row=0, column=1, padx=10)
         
         self.boton_iniciar = tk.Button(
